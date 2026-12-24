@@ -81,7 +81,7 @@ export function App() {
     <div className="page">
       <aside className="toc" aria-label="Table of contents">
         <p className="toc__brand">Aryaan Sheth</p>
-        <span className="toc__role">AI &amp; Backend Engineer · Toronto</span>
+        <span className="toc__role">Backend Engineer · Toronto</span>
         <nav>
           <ul className="toc__list">
             <li><a href="#index"><span className="num">00</span><span>Index</span></a></li>
@@ -94,7 +94,7 @@ export function App() {
         </nav>
         <div className="toc__meta">
           <span>Toronto · UTC−5</span>
-          <span>v. 26.05</span>
+          <span>v. 26.12</span>
           <span>set in Inter Tight</span>
         </div>
       </aside>
@@ -104,47 +104,40 @@ export function App() {
           <>
             <section className="section" id="index">
               <p className="section__num">00 · Index</p>
-              <h1 className="section__head section__head--lede">A quick index of who I am and what I build.</h1>
+              <h1 className="section__head section__head--lede">Hey, I'm Aryaan Sheth</h1>
               <div className="section__body">
                 <p>
-                  I'm <strong>Aryaan Sheth</strong>, a CS student at McMaster building things in
-                  the AI and backend space. Right now I'm at Friedmann AI working on LLM security
-                  and performance while finishing up my degree.
+                  I work on the backend at <strong>MASV</strong> and I'm finishing up my CS degree at McMaster.
                 </p>
                 <p>
-                  I work across AI pipelines, cloud infrastructure, and developer tooling.
-                  I ship open source libraries when I hit friction that doesn't have a good solution yet.
+                  I'm pretty into networking, cloud infra and figuring out why stuff is slow.
+                  Most of my side projects start with me going "how hard could it be to just build this myself?"
                 </p>
-                <p>Six sections. Read what's relevant.</p>
               </div>
             </section>
 
             <section className="section" id="now">
               <p className="section__num">01 · Now</p>
-              <h2 className="section__head">Building at Friedmann AI while finishing my degree.</h2>
+              <h2 className="section__head">I help people move really big files</h2>
               <div className="section__body">
                 <p>
-                  I'm a <strong>Software Engineering Intern at FriedmannAI</strong> in Oakville
-                  working on LLM security and performance. So far I've shipped a hardened system
-                  prompt that basically stopped jailbreaks, an LLM pipeline to catch financial
-                  profile discrepancies, an <strong>evals system</strong> to track model performance
-                  over time, and an image templating engine for consistent LLM-generated client outputs.
+                  Say ur uploading 200 GB of footage and ur wifi cuts out at 99%.
+                  The last thing u wanna do is start over.
                 </p>
                 <p>
-                  On the side I'm maintaining <strong>PromptLint</strong>, a static analysis tool
-                  for LLM prompts. The idea is simple: treat your prompts like code, lint them, and
-                  catch issues before they hit production.
+                  That's the kind of stuff I work on at <strong>MASV</strong>. Most of my time goes
+                  into figuring out what's slowing transfers down, making them more reliable
+                  and keeping ur files secure.
                 </p>
                 <p>
-                  Open to full-time AI or backend roles starting 2027. If something looks interesting,
-                  let's talk.
+                  On the side I maintain <strong>PromptLint</strong>. It's basically ESLint for LLM prompts.
                 </p>
               </div>
             </section>
 
             <section className="section" id="experience">
               <p className="section__num">02 · Experience</p>
-              <h2 className="section__head">Every place I've worked, in order.</h2>
+              <h2 className="section__head">Where I've worked</h2>
               <div className="section__body">
                 <table className="years" aria-label="Work history">
                   <thead>
@@ -152,7 +145,12 @@ export function App() {
                   </thead>
                   <tbody>
                     <tr>
-                      <td>2026&ndash;Present</td>
+                      <td>Aug 2026&ndash;Present</td>
+                      <td>MASV</td>
+                      <td>Backend Engineer · File transfer performance, reliability and security</td>
+                    </tr>
+                    <tr>
+                      <td>2026</td>
                       <td>FriedmannAI</td>
                       <td>Software Engineer Intern · LLM security and performance: jailbreak mitigation, financial discrepancy detection, evals pipeline, image templating engine</td>
                     </tr>
@@ -183,15 +181,15 @@ export function App() {
 
             <section className="section" id="projects">
               <p className="section__num">03 · Projects</p>
-              <h2 className="section__head">Things I've built and shipped.</h2>
+              <h2 className="section__head">Stuff I've built</h2>
               <div className="section__body">
                 <ul className="projects">
                   <li>
                     <div className="proj__head">
                       <a href="https://promptlint.dev" target="_blank" rel="noopener noreferrer">PromptLint</a>
-                      <span className="proj__stat">3200+ downloads</span>
+                      <span className="proj__stat">~4,500 downloads</span>
                     </div>
-                    <span className="proj__sub">ESLint for LLM prompts. Static analysis that reduces costs and improves reliability across your prompt library.</span>
+                    <span className="proj__sub">Checks ur prompts for issues before u ship them. Runs locally or in CI.</span>
                     <span className="proj__meta">TypeScript · Python · CI/CD · LLM</span>
                     <div className="proj__links">
                       <a href="https://promptlint.dev" target="_blank" rel="noopener noreferrer">↗ Live</a>
@@ -211,9 +209,9 @@ export function App() {
                   <li>
                     <div className="proj__head">
                       <a href="https://hex.pm/packages/gloq" target="_blank" rel="noopener noreferrer">gloq</a>
-                      <span className="proj__stat">950+ downloads</span>
+                      <span className="proj__stat">1,700 downloads</span>
                     </div>
-                    <span className="proj__sub">Gleam wrapper for the GroqCloud LLM API. Type-safe LLM calls on the BEAM ecosystem.</span>
+                    <span className="proj__sub">A typed Gleam client for GroqCloud so u can call LLMs without writing all the HTTP stuff yourself.</span>
                     <span className="proj__meta">Gleam · Erlang VM · LLM</span>
                     <div className="proj__links">
                       <a href="https://hex.pm/packages/gloq" target="_blank" rel="noopener noreferrer">↗ hex.pm</a>
